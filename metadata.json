@@ -1,0 +1,6 @@
+{
+  "name": "SintesisAI — Studio Orkestrator Prompt Multi-AI",
+  "description": "Rakit, gabungkan, dan optimalkan satu master prompt yang mengorkestrasi berbagai kemampuan AI sekaligus: penalaran, riset, coding, visual, video, audio, dan evaluasi kritis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
